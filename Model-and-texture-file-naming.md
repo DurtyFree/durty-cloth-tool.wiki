@@ -10,9 +10,21 @@ If the tool is not able to resolve some of the needed meta data information, fro
 
 # Component & Prop file names
 Example file name: `accs_000_u`<br>
-This will be resolved to the first (`_000_`) undershirt (`accs` [component of type 8]), without any specific skin tone data (`_u`).
+This will be resolved to the first (`_000_`) undershirt (`accs_` [component of type 8]), without any specific skin tone data (`_u`).
 
-If you want to change the automatic resolving of this specific model drawable type, to for example a top (`jbib` [component of type 11]), rename the file to: `jbib_000_u`.
+If you want to change the automatic resolving of this specific model drawable type, to for example a top (`jbib_` [component of type 11]), rename the file to: `jbib_000_u`.
 
 ## Always change related texture file names too
 Textures for a specific model can be named like `accs_diff_000_a_uni` for our example above. If you change the drawable type of the model, all related textures have to be renamed too in order to match it properly: `jbib_diff_000_a_uni`
+
+# Texture file names
+Example texture file name: `accs_diff_000_a_uni`<br>
+This will be resolved to the first texture variation (`_a_`) of the first undershirt (`_000_` of `accs_` [component of type 8]) model. `diff_` indicates its a diffuse texture and `_uni` indicates its a universally useable texture.
+
+## Changing the position / id of the texture variations
+The game supports **up to 26 texture variations** for each cloth model, the letters `a` - `z` indicate the position / id of the texture.
+Examples:<br>
+`accs_diff_000_a_uni` would be the first texture (id = 0)<br>
+`accs_diff_000_b_uni` would be the second texture (id = 1)<br>
+`accs_diff_000_c_uni` would be the third texture (id = 2)<br>
+This goes up to the letter z `accs_diff_000_z_uni` (id = 25)
