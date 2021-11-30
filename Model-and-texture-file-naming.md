@@ -8,7 +8,7 @@ If the tool is not able to resolve some of the needed meta data information, fro
 - Drawable Type (`lowr`, `uppr`, `head`, `feet` ...)
 - Has skin tone data (`_r` or `_u` suffix)
 
-# Drawable model file names (Component & Props)
+# Drawable model file names (Components & Props)
 Cloth components and props are both drawable models of a specific type, the file names are very similar.
 
 ## Component file names
@@ -26,8 +26,22 @@ Changing works same like for components, except props don't need any skin tone s
 ## Always change related texture file names too
 Textures for a specific model can be named like `accs_diff_000_a_uni` for our example above. If you change the drawable type of the model, all related textures have to be renamed too in order to match it properly: `jbib_diff_000_a_uni`
 
-## Possible drawable types (Prop & Component)
+## Possible drawable types (Components & Props)
 These are all valid names to be used on the file names and how they translate to the game ids.
+
+### Components:
+* `head` (component id 0, drawable type 0)
+* `berd` (component id 1, drawable type 1)
+* `hair` (component id 2, drawable type 2)
+* `uppr` (component id 3, drawable type 3)
+* `lowr` (component id 4, drawable type 4)
+* `hand` (component id 5, drawable type 5)
+* `feet` (component id 6, drawable type 6)
+* `teef` (component id 7, drawable type 7)
+* `accs` (component id 8, drawable type 8)
+* `task` (component id 9, drawable type 9)
+* `decl` (component id 10, drawable type 10)
+* `jbib` (component id 11, drawable type 11)
 
 ### Props:
 * `head` (prop id 0, drawable type 12)
@@ -43,20 +57,6 @@ These are all valid names to be used on the file names and how they translate to
 * `rfoot` (prop id 10, drawable type 22)
 * `unk1` (prop id 11, drawable type 23)
 * `unk2` (prop id 12, drawable type 24)
-
-### Components:
-* `head` (component id 0, drawable type 0)
-* `berd` (component id 1, drawable type 1)
-* `hair` (component id 2, drawable type 2)
-* `uppr` (component id 3, drawable type 3)
-* `lowr` (component id 4, drawable type 4)
-* `hand` (component id 5, drawable type 5)
-* `feet` (component id 6, drawable type 6)
-* `teef` (component id 7, drawable type 7)
-* `accs` (component id 8, drawable type 8)
-* `task` (component id 9, drawable type 9)
-* `decl` (component id 10, drawable type 10)
-* `jbib` (component id 11, drawable type 11)
 
 # Texture file names
 Example texture file name: `accs_diff_000_a_uni`<br>
