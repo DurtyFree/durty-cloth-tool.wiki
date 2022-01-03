@@ -12,7 +12,7 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 * In game version **b2060** (mpsum) we had **8 additional free .ymt slots to be used**
 * In game version **b2189** (mpheist4) we had **6 additional free .ymt slots to be used**
 * In game version **b2372** (mptuner) we had **4 additional free .ymt slots to be used**
-* In game version **b2545** (mpsecurity) we had **2 additional free .ymt slots to be used**
+* In **current** game version **b2545** (mpsecurity) we have **2 additional free .ymt slots to be used**
 
 ## Effects of reaching the limit
 Using up more than the additional free .ymt slots for one gender in the given versions, will end up with your **game crashing or other weird issues**.
@@ -29,7 +29,7 @@ SCRIPT ERROR: Execution of native 00a1cadd00108836 in script host failed: Error 
 ```
 
 ## Why not put all clothes in one big .ymt file
-Each .ymt file can define up to a **total of 128 (0-127) cloth items per drawable type**. Drawable types being jbib, feet, teef etc. - Each type representing model parts like pants, shirts, hats...
+Each .ymt file can define up to a **total of 128 (0-127) cloth items per drawable type, per gender**. Drawable types being jbib, feet, teef etc. - Each type representing model parts like pants, shirts, hats...
 
 When this limit is reached, we have to create a new .ymt file in order to add more clothes.
 
@@ -50,3 +50,6 @@ Lets do another one with 1 advanced addon cloth pack. We have 1 addon cloth pack
 In case these limits don't satisfy your needs of adding hundreds of more modding clothes, the only case to workaround these limits is currently by overwriting clothes provided by the game itself. (So called replace mods / clothes)
 
 As Durty Cloth Tool doesn't support this yet, I will not go into detail on how to do this.
+
+# Credits
+Thanks to `FumaPraQue` for his deep research on this topic over at the FiveM forums: https://forum.cfx.re/t/setplayermodel-crash-when-you-have-too-much-ymts-assigned-to-a-freemode-ped-model/1934063
