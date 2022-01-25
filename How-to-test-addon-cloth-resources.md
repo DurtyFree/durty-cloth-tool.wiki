@@ -10,10 +10,17 @@ _Please keep in mind this article is WIP and will be enhanced further (With scre
   - Make sure to add the resource name to the server.cfg file
 - Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
 - Start your server and connect to it (localhost)
-- Press F6 to open the cloth menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
+- Press `F6` to open the cloth menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
 ### Testing on FiveM
-TODO
+- Download and setup a clean FiveM server
+  - See the docs for more information regarding this: https://docs.fivem.net/docs/server-manual/setting-up-a-server/
+- Download vmenu and put it in your server/resources folder (https://forum.cfx.re/t/vmenu/88868)
+  - Get latest release here: https://github.com/TomGrobbe/vMenu/releases
+  - See detailed installation steps here: https://docs.vespura.com/vmenu/installation/#installation-steps
+- Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
+- Start your server and connect to it (localhost)
+- Press `M` to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
 ### Testing on Singleplayer
 - Download and install OpenIV (https://openiv.com/)
