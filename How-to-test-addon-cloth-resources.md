@@ -19,6 +19,7 @@ _Please keep in mind this article is WIP and will be enhanced further (With scre
   - Get latest release here: https://github.com/TomGrobbe/vMenu/releases
   - See detailed installation steps here: https://docs.vespura.com/vmenu/installation/#installation-steps
 - Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
+- Add `start clothtoolresourcename` to your `server.cfg`
 - Start your server and connect to it (localhost)
 - Press `M` to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
