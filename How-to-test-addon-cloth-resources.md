@@ -33,6 +33,6 @@ _Please keep in mind this article is WIP and will be enhanced further (With scre
 - In order to make the game load this new dlc.rpf file, we need to modify the games dlclist.xml, this can be done by searching for dlclist.xml using OpenIV and copying it to your mods folder: `mods/update/update.rpf/common/data` (Create it if its not there)
 - Edit the last entry of your dlclist.xml file and make sure to add a similar entry with the name of your addon cloth resource (Collection name your assigned when building the resource in Durty Cloth Tool)
 - To apply the new clothes you will need some mod menu, suggested ones are:
-  - Menyoo: https://gta5-mods.com/scripts/menyoo-pc-sp
+  - Menyoo: https://github.com/MAFINS/MenyooSP/releases (5mods: https://gta5-mods.com/scripts/menyoo-pc-sp)
   - Character Menu: https://gta5-mods.com/scripts/charactermenu
   - (Please see related installation guides there)
