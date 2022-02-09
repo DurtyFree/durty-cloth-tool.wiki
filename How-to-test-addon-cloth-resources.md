@@ -9,6 +9,15 @@ _Please keep in mind this article is WIP and will be enhanced further (With scre
 - Download alt:V better clothing menu and put it in your server/resources folder (https://github.com/LeCyreaxYT/altv-better-clothing)
   - Make sure to add the resource name to the server.cfg file
 - Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
+- Add `yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your `server.cfg` as a seperate line below `resources: [` and before the enclosing `]`
+
+Your server.cfg resources configuration could look similar to this:
+```markdown
+resources: [
+  altv-better-clothing,
+  newclothes
+]
+```
 - Start your server and connect to it (localhost)
 - Press `F6` to open the cloth menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
@@ -19,7 +28,7 @@ _Please keep in mind this article is WIP and will be enhanced further (With scre
   - Get latest release here: https://github.com/TomGrobbe/vMenu/releases
   - See detailed installation steps here: https://docs.vespura.com/vmenu/installation/#installation-steps
 - Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
-- Add `start clothtoolresourcename` to your `server.cfg`
+- Add `start yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your `server.cfg`
 - Start your server and connect to it (localhost)
 - Press `M` to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
