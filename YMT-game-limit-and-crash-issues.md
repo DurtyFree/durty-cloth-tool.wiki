@@ -33,16 +33,16 @@ Number represents the internal component type / id.
 - **0** ANCHOR_HEAD
 - **1** ANCHOR_EYES
 - **2** ANCHOR_EARS
-- **3** ANCHOR_MOUTH (Unused)
-- **4** ANCHOR_LEFT_HAND (Unused)
-- **5** ANCHOR_RIGHT_HAND (Unused)
+- **3** ANCHOR_MOUTH _(Unused)_
+- **4** ANCHOR_LEFT_HAND _(Unused)_
+- **5** ANCHOR_RIGHT_HAND _(Unused)_
 - **6** ANCHOR_LEFT_WRIST
 - **7** ANCHOR_RIGHT_WRIST
-- **8** ANCHOR_HIP (Unused)
-- **9** ANCHOR_LEFT_FOOT (Unused)
-- **10** ANCHOR_RIGHT_FOOT (Unused)
-- **11** ANCHOR_PH_L_HAND (Unused)
-- **12** ANCHOR_PH_R_HAND (Unused)
+- **8** ANCHOR_HIP _(Unused)_
+- **9** ANCHOR_LEFT_FOOT _(Unused)_
+- **10** ANCHOR_RIGHT_FOOT _(Unused)_
+- **11** ANCHOR_PH_L_HAND _(Unused)_
+- **12** ANCHOR_PH_R_HAND _(Unused)_
 
 # YMT Limit in detail
 Every limit **applies to one gender only** for example, if we talk about 10 additional free .ymt slots available, it means you can add 10 .ymt slots for female & male ped.
