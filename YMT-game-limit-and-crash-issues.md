@@ -1,8 +1,48 @@
 # GTA V Game Engine limits
 Internally the game has a fixed amount of .ymt files that can be loaded in total. This limit seems to be **80** .ymt files **per gender** in total.
-With every GTA: Online DLC that is pushed, R* adds new clothes and therefore takes up more .ymt files - until the limit is reached.
+With every GTA: Online DLC that is pushed, R* adds new clothes and therefore takes up more .ymt files - until the limit is reached. Additionally there is a limit of components/props that can be added per drawable/component type.
 
-## Limits in detail
+# Component/Prop limit per type
+Clothes are categorized into **components** and **props**, where components are everything you wear as clothes (Shirts, Pants, Shoes etc) and props are everything you can put on top of your model (like hats, glasses, watches, ear rings etc.)
+
+Internally we call all these types together **drawable types**, the game currently has 25 drawable types in total. Some of them are unused tho.
+
+One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.<br>
+For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
+
+## Drawable Types
+Number represents the internal component type / id.
+
+**Components**
+- **0** PV_COMP_HEAD
+- **1** PV_COMP_BERD
+- **2** PV_COMP_HAIR
+- **3** PV_COMP_UPPR
+- **4** PV_COMP_LOWR
+- **5** PV_COMP_HAND
+- **6** PV_COMP_FEET
+- **7** PV_COMP_TEEF
+- **8** PV_COMP_ACCS
+- **9** PV_COMP_TASK
+- **10** PV_COMP_DECL
+- **11** PV_COMP_JBIB
+
+**Props**
+- **0** ANCHOR_HEAD
+- **1** ANCHOR_EYES
+- **2** ANCHOR_EARS
+- **3** ANCHOR_MOUTH (Unused)
+- **4** ANCHOR_LEFT_HAND (Unused)
+- **5** ANCHOR_RIGHT_HAND (Unused)
+- **6** ANCHOR_LEFT_WRIST
+- **7** ANCHOR_RIGHT_WRIST
+- **8** ANCHOR_HIP (Unused)
+- **9** ANCHOR_LEFT_FOOT (Unused)
+- **10** ANCHOR_RIGHT_FOOT (Unused)
+- **11** ANCHOR_PH_L_HAND (Unused)
+- **12** ANCHOR_PH_R_HAND (Unused)
+
+# YMT Limit in detail
 Every limit **applies to one gender only** for example, if we talk about 10 additional free .ymt slots available, it means you can add 10 .ymt slots for female & male ped.
 
 Lets take a look at **how Rockstar Games takes up the free .ymt slots every update**:
@@ -33,12 +73,12 @@ Each .ymt file can define up to a **total of 128 (0-127) cloth items per drawabl
 
 When this limit is reached, we have to create a new .ymt file in order to add more clothes.
 
-# How to prevent the issues
+## How to prevent YMT amount related issues
 The most simple way to not have any issues at all, is to just keep your addon cloth packs to a minimum. For example **don't try to have more than 1 addon cloth pack containing clothes for female & male ped** or **alternatively 2 addon cloth packs with each containing just male or female clothes**.
 
 You will always need to keep in mind that every cloth collection created for one gender, will end up creating 1 .ymt file. Additionally if you have special flags enabled for any of your clothes (Like Is High Heels, Cut Hairs etc), one extra creaturemetadata.ymt file will be created. This one also counts up to the general .ymt limit per gender.
 
-## Examples
+### Examples
 Lets say we run the GTA with the latest GTA: Online Update `mpsecurity`.
 We created one basic addon cloth pack with female and ped clothes, without any special flags (Is High Heels, Cut Hairs etc). This should work fine as we are now using up 2 of the 4 additional .ymt slots we have available. This would be enough to create one additional basic addon cloth pack.
 
@@ -46,7 +86,7 @@ Another example would be creating 2 basic addon cloth packs, each having male & 
 
 Lets do another one with 1 advanced addon cloth pack. We have 1 addon cloth pack that contains female & male clothes + special flags set (high heels flag and cut hairs for example). This will end up using up 4 of the 4 additional .ymt slots available. We will not be able to use any additional addon cloth pack.
 
-## Replacing clothes
+# Replacing clothes
 In case these limits don't satisfy your needs of adding hundreds of more modding clothes, the only case to workaround these limits is currently by overwriting clothes provided by the game itself. (So called replace mods / clothes)
 
 As Durty Cloth Tool doesn't support this yet, I will not go into detail on how to do this.
