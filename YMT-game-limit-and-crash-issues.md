@@ -10,7 +10,14 @@ Clothes are categorized into **components** and **props**, where components are 
 Internally we call all these types together **drawable types**, the game currently has 25 drawable types in total. Some of them are unused tho.
 
 One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.<br>
+For **Props** there is an additional limit of **255 total props allowed to exist** in the entire game (base + addons).<br>
+
 For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
+Currently there 
+
+<br>
+
+_Durty Cloth Tool will automatically make sure you are not hitting any of these limits, and warn you if you do_
 
 ## Drawable Types
 Number represents the internal component type / id.
@@ -62,6 +69,7 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 Using up more than the additional free .ymt slots for one gender in the given versions, will end up with your **game crashing or other weird issues**.
 
 For example in **FiveM** you will end up with crashes like:
+![](https://i.imgur.com/zN3AfEC.png)
 * b1604: `oven-happy-sad` || GTA5.exe!sub_1406B14FC (0xf)
 * b2189: `earth-august-saturn` || FiveM_b2189_GTAProcess.exe!sub_1406D21B0 (0xf)
 * b2372: `yellow-stairway-december` || FiveM_b2372_GTAProcess.exe!sub_14070E7A8 (0xf)
@@ -71,6 +79,15 @@ While you will be receiving errors in the console similar to:
 InvokeNative: execution failed: Error executing native 0x00a1cadd00108836 at address 0x1407a0b54.
 SCRIPT ERROR: Execution of native 00a1cadd00108836 in script host failed: Error executing native 0x00a1cadd00108836 at address 0x1407a0b54.
 ```
+
+## `pool full size == 85500` error
+Adding more YTD files than a certain limit by either putting new vehicles, new clothes, new MLOs or similar on your server, will possibly cause a **full game pool** error, which essentially means that you have hit the total amounts of YTD files supported by the game.
+
+For example in **FiveM** you will end up with crashes like:
+
+![](https://i.imgur.com/WWMIwjU.png)
+
+The only way to currently fix this is by trying to shrink down the amounts of YTDs you are adding to your game/server.
 
 ## Why not put all clothes in one big .ymt file
 Each .ymt file can define up to a **total of 128 (0-127) cloth items per drawable type, per gender**. Drawable types being jbib, feet, teef etc. - Each type representing model parts like pants, shirts, hats...
