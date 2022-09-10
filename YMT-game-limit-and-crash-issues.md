@@ -69,12 +69,14 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 Using up more than the additional free .ymt slots for one gender in the given versions, will end up with your **game crashing or other weird issues**.
 
 For example in **FiveM** you will end up with crashes like:
-![](https://i.imgur.com/zN3AfEC.png)
+
+![](https://i.imgur.com/zRSs2zX.png)
 * b1604: `oven-happy-sad` || GTA5.exe!sub_1406B14FC (0xf)
 * b2189: `earth-august-saturn` || FiveM_b2189_GTAProcess.exe!sub_1406D21B0 (0xf)
 * b2372: `yellow-stairway-december` || FiveM_b2372_GTAProcess.exe!sub_14070E7A8 (0xf)
 
 While you will be receiving errors in the console similar to:
+![](https://i.imgur.com/zN3AfEC.png)
 ```log
 InvokeNative: execution failed: Error executing native 0x00a1cadd00108836 at address 0x1407a0b54.
 SCRIPT ERROR: Execution of native 00a1cadd00108836 in script host failed: Error executing native 0x00a1cadd00108836 at address 0x1407a0b54.
