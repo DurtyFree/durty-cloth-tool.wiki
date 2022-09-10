@@ -1,5 +1,5 @@
 # GTA V Game Engine limits
-Internally the game has a fixed amount of .ymt files that can be loaded in total. This limit seems to be **80** .ymt files **per gender** in total.
+Internally the game has a fixed amount of .ymt files that can be loaded in total. This limit seems to be ~~80 (before mpg9ec)~~ **around 100 (since mpg9ec)** .ymt files **per gender** in total.
 With every GTA: Online DLC that is pushed, R* adds new clothes and therefore takes up more .ymt files - until the limit is reached. 
 
 Additionally there is a limit of components/props that can be added per drawable/component type.
