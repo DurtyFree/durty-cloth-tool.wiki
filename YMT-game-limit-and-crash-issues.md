@@ -10,7 +10,7 @@ Clothes are categorized into **components** and **props**, where components are 
 Internally we call all these types together **drawable types**, the game currently has 25 drawable types in total. Some of them are unused tho.
 
 One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.<br>
-For **Props** there is an additional limit of **255 total props allowed to exist** in the entire game (base + addons).<br>
+For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons).<br>
 
 For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
 Currently there 
