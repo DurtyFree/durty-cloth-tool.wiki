@@ -64,7 +64,8 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 * In game version **b2545** (mpsecurity) we have **2 additional free .ymt slots to be used**
 * In game version **b2612** (mpg9ec), R* seems to have increased the YMT limit, we have **about 20 additional free .ymt slots to be used**
 * In game version **b2699** (mpsum2), we have **about 16 additional free .ymt slots to be used**
-* In **current** game version **b2802/b2824/b2845** (mpchristmas3), we have **about 14 additional free .ymt slots to be used**
+* In game version **b2802/b2824/b2845** (mpchristmas3), we have **about 14 additional free .ymt slots to be used**
+* In **current** game version **b2944** (mp2023_01), we have **about 13 additional free .ymt slots to be used**
 
 ## Effects of reaching the limit
 Using up more than the additional free .ymt slots for one gender in the given versions, will end up with your **game crashing or other weird issues**.
