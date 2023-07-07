@@ -7,13 +7,15 @@ Additionally there is a limit of components/props that can be added per drawable
 # Component/Prop limit per type
 Clothes are categorized into **components** and **props**, where components are everything you wear as clothes (Shirts, Pants, Shoes etc) and props are everything you can put on top of your model (like hats, glasses, watches, ear rings etc.)
 
-Internally we call all these types together **drawable types**, the game currently has 25 drawable types in total. Some of them are unused tho.
+> Internally we call all these types together **drawable types**, the game currently has 25 drawable types in total. Some of them are unused tho.
 
-One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.<br>
+### 128 drawables (component/prop) per type, per gender
+One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.
+
+> For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
+
+### 255 props (hats etc) per gender total
 For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons).<br>
-
-For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
-Currently there 
 
 <br>
 
@@ -104,17 +106,32 @@ The most simple way to not have any issues at all, is to just keep your addon cl
 You will always need to keep in mind that every cloth collection created for one gender, will end up creating 1 .ymt file. Additionally if you have special flags enabled for any of your clothes (Like Is High Heels, Cut Hairs etc), one extra creaturemetadata.ymt file will be created. This one also counts up to the general .ymt limit per gender.
 
 ### Examples
-Lets say we run the GTA with the latest GTA: Online Update `mpsecurity`.
-We created one basic addon cloth pack with female and ped clothes, without any special flags (Is High Heels, Cut Hairs etc). This should work fine as we are now using up 2 of the 4 additional .ymt slots we have available. This would be enough to create one additional basic addon cloth pack.
+Lets say we run some multiplayer mod with the GTA Online Update `mptuner`, which has **4 free YMT slots for clothes** (it was before R* raised the YMT limits a bit).
 
-Another example would be creating 2 basic addon cloth packs, each having male & female clothes without any special flags set. This should be fine as we are now using up 4 of the 4 additional .ymt slots. We will not be able to use any additional addon cloth pack.
+
+We create one basic addon cloth pack with female and ped clothes, without any special flags (Is High Heels, Cut Hairs etc). This should work fine as we are now using up 2 of the 4 additional .ymt slots we have available. This would be enough to create one additional basic addon cloth pack.
+
+> Setting special flags like Is High Heels, Cut Hairs etc will generate an additional YMT file that will also count towards the YMT limit
+
+<br>
+
+Another example would be creating 2 basic addon cloth packs, each having male & female clothes without any special flags set. This should be fine as we are now using up 4 of the 4 additional .ymt slots. **We will not be able to use any additional addon cloth pack.**
+
+> Each of our basic addon cloth pack / resource will take up 2 YMTs (1x male clothes, 1x female clothes)
+
+<br>
 
 Lets do another one with 1 advanced addon cloth pack. We have 1 addon cloth pack that contains female & male clothes + special flags set (high heels flag and cut hairs for example). This will end up using up 4 of the 4 additional .ymt slots available. We will not be able to use any additional addon cloth pack.
 
-# Replacing clothes
+> With special flags set there will be an additional YMT file generated that is needed to make this work, this will count towards the general YMT limit
+
+# Replacing vanilla / R* clothes
 In case these limits don't satisfy your needs of adding hundreds of more modding clothes, the only case to workaround these limits is currently by overwriting clothes provided by the game itself. (So called replace mods / clothes)
 
-As Durty Cloth Tool doesn't support this yet, I will not go into detail on how to do this.
+As Durty Cloth Tool doesn't support this yet, I will not go much into detail on how to do this.
+
+> **Pleb Masters: Forge** is a useful tool to **figure out texture & model file paths of clothes** you want to replace, as you will need the file names and collection names for replacing them. See https://forge.plebmasters.de/clothes/
+![](https://i.imgur.com/01P6nHY.png)
 
 # Credits
 Thanks to `FumaPraQue` for his deep research on this topic over at the FiveM forums: https://forum.cfx.re/t/setplayermodel-crash-when-you-have-too-much-ymts-assigned-to-a-freemode-ped-model/1934063
