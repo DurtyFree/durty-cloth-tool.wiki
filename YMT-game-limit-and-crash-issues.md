@@ -12,11 +12,13 @@ Clothes are categorized into **components** and **props**, where components are 
 ### 128 drawables (component/prop) per type, per gender
 One **YMT** file (per gender) can hold **128 cloth items per drawable type** in total.
 
-> For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations.
+> For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations. Going beyond this limit can and will cause game crashes.
 
 ### 255 props (hats etc) per gender total
 For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons).<br>
 
+> Going beyond this limit will in most cases not cause any game crashes but instead just appear as invisible props. You won't see the props like hats beyond the limit of 255 total of their respective type.
+ 
 <br>
 
 _Durty Cloth Tool will automatically make sure you are not hitting any of these limits, and warn you if you do_
