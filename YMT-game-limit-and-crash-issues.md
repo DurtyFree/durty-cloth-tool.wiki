@@ -56,7 +56,7 @@ Number represents the internal component type / id.
 - **12** ANCHOR_PH_R_HAND _(Unused)_
 
 # YMT Limit in detail
-Every limit **applies to one gender only** for example, if we talk about 10 additional free .ymt slots available, it means you can add 10 .ymt slots for female & male ped.
+YMT limit **applies to each gender** for example, if we talk about 10 additional free .ymt slots available, it means you have 10 .ymt slots for female and 10 .ymt slots for male ped.
 
 Lets take a look at **how Rockstar Games takes up the free .ymt slots every update**:
 * In game version **b1604** (mpchristmas2018) we had **14 additional free .ymt slots to be used**
