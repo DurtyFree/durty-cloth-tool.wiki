@@ -89,14 +89,16 @@ InvokeNative: execution failed: Error executing native 0x00a1cadd00108836 at add
 SCRIPT ERROR: Execution of native 00a1cadd00108836 in script host failed: Error executing native 0x00a1cadd00108836 at address 0x1407a0b54.
 ```
 
-## `pool full size == 85500` error
-Adding more YTD files than a certain limit by either putting new vehicles, new clothes, new MLOs or similar on your server, will possibly cause a **full game pool** error, which essentially means that you have hit the total amounts of YTD files supported by the game.
+## `TxdStore Pool Full, Size == 95500` error
+Adding more YTD files than a certain limit by either putting new vehicles, new clothes, new MLOs or similar on your server, will possibly cause a **game pool full** error, which essentially means that you have hit the total amounts of YTD files supported by the game.
+
+> This error was previously known as `pool full size == 85500`
 
 For example in **FiveM** you will end up with crashes like:
 
-![](https://i.imgur.com/WWMIwjU.png)
+![](https://i.imgur.com/nnQ12vb.png)
 
-The only way to currently fix this is by trying to shrink down the amounts of YTDs you are adding to your game/server.
+> The only way to currently fix this is by trying to shrink down the amounts of YTDs you are adding to your game/server. This means you will have to remove either some other mods (like vehicles / mlos etc) or some clothes from your clothes resource.
 
 ## Why not put all clothes in one big .ymt file
 Each .ymt file can define up to a **total of 128 (0-127) cloth items per drawable type, per gender**. Drawable types being jbib, feet, teef etc. - Each type representing model parts like pants, shirts, hats...
