@@ -1,47 +1,93 @@
-Testing your addon cloth resources **should always happen on a clean environment** - this means to not run any other mods or server resources other than what is needed to test your new clothes.
+# How To Test Add-On Cloth Resources 👕
 
-Depending on the type of your addon resource, this can be different.<br>
-_Please keep in mind this article is WIP and will be enhanced further (With screenshots etc) in the future._
+Testing your add-on cloth resources **should always happen on a clean enviroment** - This means that you should ideally not run any other mods or server resources other than what is ***needed*** to test your new clothes.
 
-### Testing on alt:V
-- Download and setup a clean alt:V server (https://altv.mp/#/downloads)
-  - See the docs for more information regarding this: https://wiki.altv.mp/wiki/Tutorial:Setup_Windows_Server
-- Download alt:V better clothing menu and put it in your server/resources folder (https://github.com/LeCyreaxYT/altv-better-clothing)
-  - Make sure to add the resource name to the server.cfg file
-- Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
-- Add `yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your `server.cfg` as a seperate line below `resources: [` and before the enclosing `]`
+Depending on the type of add-on resource, this can be different.
+
+All add-on clothing items will __**always**__ appear at the end of your clothing scripts such as Menyoo or vMenu, if you are struggling to find them, please reach out to the respective script creators, as we cannot garauntee support for each and every script.
+
+*Please keep in mind this article is a WIP and will be enhanced further (with screenshots etc) in the future.
+
+
+## Testing On AltV:
+
+- Download and setup a clean AltV [server](https://altv.mp/#/downloads).
+   See the docs for more information regarding [setting up a windows server](https://wiki.altv.mp/wiki/Tutorial:Setup_Windows_Server).
+- Download AltV [Better Clothing Menu](https://github.com/LeCyreaxYT/altv-better-clothing) and put it in your **server / resources folder.**
+   Make sure to add the resource name to the server.cfg file
+
+- Move the Durty Cloth Tool generated add-on generated resources to your server/resources folder
+Add yourclothtoolresourcename (Should be named like your cloth collection, visible in the build window) to your server.cfg as a seperate line below resources: [ and before the enclosing ]
+
 
 Your server.cfg resources configuration could look similar to this:
-```markdown
+
+```
 resources: [
   altv-better-clothing,
   newclothes
 ]
 ```
-- Start your server and connect to it (localhost)
-- Press `F6` to open the cloth menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
-### Testing on FiveM
-- Download and setup a clean FiveM server
-  - See the docs for more information regarding this: https://docs.fivem.net/docs/server-manual/setting-up-a-server/
-- Download vmenu and put it in your server/resources folder (https://forum.cfx.re/t/vmenu/88868)
-  - Get latest release here: https://github.com/TomGrobbe/vMenu/releases
-  - See detailed installation steps here: https://docs.vespura.com/vmenu/installation/#installation-steps
-- Move the by Durty Cloth Tool generated cloth addon resources to your server/resources folder
-- Add `start yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your `server.cfg`
 - Start your server and connect to it (localhost)
-- Press `M` to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes)
 
-### Testing on Singleplayer
-- Download and install OpenIV (https://openiv.com/)
-- Open OpenIV ASI Manager and install ASI Loader & OpenIV.ASI
+- Once in your server, press `F6` to open the cloth menu and browse through your new added clothing. 
+
+**They are always added to the end of the list.**
+
+
+------------------------------
+
+## Testing On FiveM:
+
+## DISCLAIMER - Please ensure you are subscribed to Cfxre's [Cfx.re Element Club Argentum](https://www.patreon.com/fivem)
+
+The Element Club Argentum allows server owners to stream custom clothing within the FiveM platform. Alternatively, you can set your player slots to 10 in your txAdmin or server.cfg.
+
+*Please refer to their forums on how to do this as we cannot provide support for each and every platform.*
+
+
+- Download and setup a clean [FiveM server](https://docs.fivem.net/docs/server-manual/setting-up-a-server/)
+- Download [vMenu](https://github.com/TomGrobbe/vMenu/releases) and place it within your server/resources folder
+
+*See detailed installation and permission steps [here](https://docs.vespura.com/vmenu/installation/#installation-steps).
+
+- Move the Durty Cloth Tool generated add-on generated resources to your server/resources folder
+- Add `start yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your [server.cfg](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#servercfg)
+- Start your server and connect to it (localhost)
+- Press `M` on your keyboard to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes).
+
+------------------------------
+
+
+### Testing on Singleplayer:
+
+- Download and install **OpenIV** (https://openiv.com/)
+
+- Open **OpenIV ASI Manager** and install **ASI Loader & OpenIV.ASI**
   - This allows for loading additional singleplayer mods without editing the original game
-  - See the official tutorial by OpenIV regarding this: https://openiv.com/?p=1132
-- There now should be a mods folder in your games directory, open this directory
+  - See the official tutorial by OpenIV regarding this [here](https://openiv.com/?p=1132)
+
+- There now should be a **mods folder** in your games directory. If not, it is highly recommended that you create one. Once you have done so, open this directory.
+
 - Move the by Durty Cloth Tool generated `dlc.rpf` file to this sub folder of your mods folder: `mods/update/x64/dlcpacks` (Create it if its not there)
+
 - In order to make the game load this new dlc.rpf file, we need to modify the games dlclist.xml, this can be done by searching for dlclist.xml using OpenIV and copying it to your mods folder: `mods/update/update.rpf/common/data` (Create it if its not there)
+
 - Edit the last entry of your dlclist.xml file and make sure to add a similar entry with the name of your addon cloth resource (DLC name you have configured in your project settings in Durty Cloth Tool)
+
+
 - To apply the new clothes you will need some mod menu, suggested ones are:
-  - Menyoo: https://github.com/MAFINS/MenyooSP/releases (5mods: https://gta5-mods.com/scripts/menyoo-pc-sp)
+  - Menyoo 2.0: https://github.com/itsjustcurtis/MenyooSP/releases (5mods: https://www.gta5-mods.com/scripts/menyoo-2-0)
   - Character Menu: https://gta5-mods.com/scripts/charactermenu
   - (Please see related installation guides there)
+
+
+
+------------------------------
+
+# Reminder: 
+
+It is crucial that you are away of the YMT limits within the game. This can differ depending on the version of your gamebuild.
+
+Please refer to the [YMT game limit and crash issues](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-game-limit-and-crash-issues) page for more information regarding this. 
