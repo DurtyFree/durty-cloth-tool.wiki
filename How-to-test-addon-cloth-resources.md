@@ -78,9 +78,9 @@ The Element Club Argentum allows server owners to stream custom clothing within 
 
 
 - To apply the new clothes you will need some mod menu, suggested ones are:
-  - Menyoo 2.0: https://github.com/itsjustcurtis/MenyooSP/releases (5mods: https://www.gta5-mods.com/scripts/menyoo-2-0)
-  - Character Menu: https://gta5-mods.com/scripts/charactermenu
-  - (Please see related installation guides there)
+  - Menyoo 2.0: [GitHub](https://github.com/itsjustcurtis/MenyooSP/releases), [5mods](https://www.gta5-mods.com/scripts/menyoo-2-0)
+  - [Character Menu](https://gta5-mods.com/scripts/charactermenu)
+  - *(Please see related installation guides there)*
 
 
 
@@ -88,6 +88,6 @@ The Element Club Argentum allows server owners to stream custom clothing within 
 
 # Reminder: 
 
-It is crucial that you are away of the YMT limits within the game. This can differ depending on the version of your gamebuild.
+- **It is crucial that you are away of the YMT limits within the game. This can differ depending on the version of your gamebuild.**
 
-Please refer to the [YMT game limit and crash issues](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-game-limit-and-crash-issues) page for more information regarding this. 
+  - Please refer to the [YMT game limit and crash issues](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-game-limit-and-crash-issues) page for more information regarding this. 
