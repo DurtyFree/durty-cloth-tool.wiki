@@ -25,9 +25,14 @@ Your server.cfg resources configuration could look similar to this:
 ```
 resources: [
   altv-better-clothing,
-  newclothes
+  newclothes1
+  newclothes2
+  newclothes3
+
 ]
 ```
+
+The order in which you add your clothing to your server.cfg, is the order it will appear *after* the Grand Theft Auto Online clothing. We can of course rearrange our clothing resources to our own preference, such as newclothes2, 1 then 3.
 
 - Start your server and connect to it (localhost)
 
@@ -57,6 +62,17 @@ The Element Club Argentum allows server owners to stream custom clothing within 
 - Start your server and connect to it (localhost)
 - Press `M` on your keyboard to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes).
 
+The order in which you add your clothing resources to your server.cfg, is the order it will appear in your clothing menu scriptss, *after* the original Grand Theft Auto Online clothing. For example;
+
+```cfg
+ensure ClothPack4
+ensure ClothPack2
+ensure ClothPack1
+ensure ClothPack3
+```
+
+In the example above, we would have 4 clothing packs, however in the order of 4, 2, 1, and 3. We can of course rearrange this to our own preference.
+
 ------------------------------
 
 
@@ -75,6 +91,18 @@ The Element Club Argentum allows server owners to stream custom clothing within 
 - In order to make the game load this new dlc.rpf file, we need to modify the games dlclist.xml, this can be done by searching for dlclist.xml using OpenIV and copying it to your mods folder: `mods/update/update.rpf/common/data` (Create it if its not there)
 
 - Edit the last entry of your dlclist.xml file and make sure to add a similar entry with the name of your addon cloth resource (DLC name you have configured in your project settings in Durty Cloth Tool)
+
+```xml
+<Item>dlcpacks:/clothpacknew/</Item>
+```
+
+Much like in our AltV and FiveM examples above, you can organize your add-on clothing to appear in the order you desire, which will appear *after* the default Grand Theft Auto Online clothing;
+
+```xml
+<Item>dlcpacks:/clothpacknew/</Item>
+<Item>dlcpacks:/clothpacknew3/</Item>
+<Item>dlcpacks:/clothpacknew2/</Item>
+```
 
 
 - To apply the new clothes you will need some mod menu, suggested ones are:
