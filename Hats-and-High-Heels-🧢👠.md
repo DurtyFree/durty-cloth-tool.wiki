@@ -7,7 +7,7 @@ Properly setting cloth hats or high heel shoes to work like they should is pain,
 
 You can choose between multiple options for hats to cut hairs or remove them completely while wearing the hat.
 
-This feature will __**only**__ work with default GTA Online hair, as they have been modelled to morph when the flags are set correctly, as shown below:
+This feature will __**only**__ work with default GTA Online hair or hairs that have been proper weighted. These have been modelled to morph when the flags are set correctly, as shown below:
 
 ![Screenshot 2024-03-05 160441](https://github.com/DurtyFree/durty-cloth-tool/assets/49776183/cc09420d-df1a-42cd-af74-24d49c3e826c)
 
