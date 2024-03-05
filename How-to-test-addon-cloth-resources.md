@@ -116,6 +116,6 @@ Much like in our AltV and FiveM examples above, you can organize your add-on clo
 
 # Reminder: 
 
-- **It is crucial that you are away of the YMT limits within the game. This can differ depending on the version of your gamebuild.**
+- **It is crucial that you are aware of the YMT limits within the game. This can differ depending on the version of your gamebuild.**
 
   - Please refer to the [YMT game limit and crash issues](https://github.com/DurtyFree/durty-cloth-tool/wiki/YMT-game-limit-and-crash-issues) page for more information regarding this. 
