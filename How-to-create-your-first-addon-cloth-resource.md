@@ -4,6 +4,8 @@
 
 1 - First, visit our [patreon](https://www.patreon.com/plebmasters) and subscribe to our Durty Cloth Tool License or Durty Cloth Tool License + Premium plan. Your payment may take up to 48hrs to process depending on your country of origin and is out of our control. If you face any issues, please join our [discord](https://discord.gg/pleb-masters-1074580032258854954) and have a chat with us.
 
+Your license file can be found in your PlebMaster's [account](https://forge.plebmasters.de/account?tab=licenses) under licensing.
+
 ***
 
 2 - Download the latest available version of the Durty Cloth Tool from our [GitHub releases page](https://github.com/DurtyFree/durty-cloth-tool/releases/latest/download/DurtyClothTool.App.zip).
