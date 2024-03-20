@@ -18,7 +18,10 @@ One **YMT** file (per gender) can hold **128 cloth items per drawable type** in 
 For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons).<br>
 
 > Going beyond this limit will in most cases not cause any game crashes but instead just appear as invisible props. You won't see the props like hats beyond the limit of 255 total of their respective type.
- 
+
+#### Important Notice: The 255 props limit got patched in FiveM Client Version 7669+
+> FiveM patched the ped props limit of 255 from 8bit to 32bit, which increases the ped prop limit to a total of 2,147,483,647 props. This means there is basically no need to consider any limit in this regards anymore.
+
 <br>
 
 _Durty Cloth Tool will automatically make sure you are not hitting any of these limits, and warn you if you do_
