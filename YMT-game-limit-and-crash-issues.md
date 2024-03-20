@@ -15,7 +15,7 @@ One **YMT** file (per gender) can hold **128 cloth items per drawable type** in 
 > For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations. Going beyond this limit can and will cause game crashes.
 
 ### 255 props (hats etc) per gender total
-For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons).<br>
+For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons). **This limit only applies to alt:V, RageMP and FiveM Client Version below 7559**.<br>
 
 > Going beyond this limit will in most cases not cause any game crashes but instead just appear as invisible props. You won't see the props like hats beyond the limit of 255 total of their respective type.
 
