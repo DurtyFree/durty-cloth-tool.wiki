@@ -73,6 +73,18 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 * In game version **b2944** (mp2023_01), we have **about 12 additional free .ymt slots to be used**
 * In **current** game version **b3095** (mp2023_02), we have **about 10 additional free .ymt slots to be used**
 
+# creaturemetadata files
+
+Please note that adding heels and head props to your pack will create an additional ymt file known as 'creaturemetadata' which will count towards your gamebuild ymt limit. For example, if we are on gamebuild **b3095** (mp2023_02), we have _**about**_ 10 additional free .ymt slots to be used.
+
+If we create a pack with high heels, we would be using 3 YMTs; Male clothing, Female clothing, Male & Female hats props _and_ female heels.
+
+```markdown
+mp_m_freemode_01_mp_m_yourpack.ymt
+mp_f_freemode_01_mp_f_yourpack.ymt
+mp_creaturemetadata_yourpack.ymt
+```
+
 ## Effects of reaching the limit
 Using up more than the additional free .ymt slots for one gender in the given versions, will end up with your **game crashing or other weird issues**.
 
