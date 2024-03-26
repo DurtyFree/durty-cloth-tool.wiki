@@ -21,6 +21,8 @@ For **Props** there is an additional limit of **255 total props per gender allow
 
 #### Important Notice: The 255 props limit got patched in FiveM Client Version 7669+
 > FiveM patched the ped props limit of 255 from 8bit to 32bit, which increases the ped prop limit to a total of 2,147,483,647 props. This means there is basically no need to consider any limit in this regards anymore.
+> 
+> To achieve this, you are required to use the server artificacts number 7669 or above and run the FiveM client on Latest (Unstable). Please note that instabilities may occur as this channel is mainly for public testing of new features, until Cfxre pushes it out to public release.
 
 <br>
 
