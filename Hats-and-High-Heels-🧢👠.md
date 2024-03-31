@@ -18,6 +18,19 @@ For high heel shoes you will need to tick the "Is High Heels" option to make the
 
 ![Screenshot 2024-03-05 161101](https://github.com/DurtyFree/durty-cloth-tool/assets/49776183/dc81ed4d-8b6b-4713-9476-fc33d5931420)
 
+
+## Show Floor & 3D preview high heel heights
+
+Add a floor to your 3D preview and see whether your high heel will glitch thru it or not. Change custom high heel heights with ease to its proper value, making sure it doesn't glitch in game.
+
+
+> As of version 2.5.3, you can preview the heel height adjustments live in our 3D viewer! 
+>
+> *Please note that an active license is required to use the 3D viewer*
+
+![68747470733a2f2f6173736574732e706c65626d6173746572732e64652f6475727479636c6f7468746f6f6c2f696d616765732f763235332f64757274792d636c6f74682d746f6f6c2d686967682d6865656c2d707265766965772e676966](https://github.com/DurtyFree/durty-cloth-tool/assets/49776183/4071e9d2-c2bc-42f7-8f5b-8a783ea2fb8b)
+
+
 ## Regarding Skin Tone Data:
 
 Some shoes / high heels will come with body parts such as ankles or legs. Because of this, we need to tell the game that it has skin tone data. Many users have reported that this impacts the quality of the textures, however is a Rockstar Game engine limitation and not necessarily a result of Durty Cloth Tool.
