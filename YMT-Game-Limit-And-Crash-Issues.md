@@ -15,11 +15,11 @@ One **YMT** file (per gender) can hold **128 cloth items per drawable type** in 
 > For example, you can have 128 cloth items of type PV_COMP_JBIB (Component id 11 / Shirts) for your male in one addon cloth resource. With 26 variations per cloth item, this would be 128 * 26 = 3.328 shirt variations. Going beyond this limit can and will cause game crashes.
 
 ### 255 props (hats etc) per gender total
-For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons). **This limit only applies to alt:V, RageMP and FiveM Client Version below 7559**.<br>
+For **Props** there is an additional limit of **255 total props per gender allowed to exist** in the entire game (base + addons). **This limit only applies to RageMP and FiveM Client Version below 7559**.<br>
 
 > Going beyond this limit will in most cases not cause any game crashes but instead just appear as invisible props. You won't see the props like hats beyond the limit of 255 total of their respective type.
 
-#### Important Notice: The 255 props limit got patched in FiveM Client Version 7669+
+#### Important Notice: The 255 props limit got patched in FiveM Client Version 7669+ and latest alt:V Client Releases
 > FiveM patched the ped props limit of 255 from 8bit to 32bit, which increases the ped prop limit to a total of 2,147,483,647 props. This means there is basically no need to consider any limit in this regards anymore.
 > 
 > To achieve this, you are required to use the server artificacts number 7669 or above and run the FiveM client on Latest (Unstable). Please note that instabilities may occur as this channel is mainly for public testing of new features, until Cfxre pushes it out to public release.
@@ -31,13 +31,13 @@ For **Props** there is an additional limit of **255 total props per gender allow
 > This patch was tested on the current game build (3095v Chop Shop Update), and it will work at least the older version 2372v (Los Santos Tuners).
 >
 > To install it, simply drag and drop into the root folder of GTA V. You will need the latest ASI loader and [ScriptHookV](https://dev-c.com/gtav/scripthookv/) for it to work as intended.
+> 
+> **Download the ASI file here:** https://www.gta5-mods.com/scripts/pedprop-limit-adjuster (Credits: Zombieguy and FiveM team)
 
-**Download the ASI file here:**
+### 255 high heels per gender total
+For **High Heel configurations** (creaturemetadata) there is an additional limit of **255 total per gender allowed to exist** in the entire game (base + addons). **This limit only applies to RageMP and FiveM** as alt:V patched this in most recent updates.<br>
 
-https://www.gta5-mods.com/scripts/pedprop-limit-adjuster
-
-Credits: Zombieguy and FiveM team.
-
+> Going beyond this limit will cause the high heels to not properly function / have any "high heel" effect.
 
 
 <br>
