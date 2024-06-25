@@ -92,7 +92,8 @@ Lets take a look at **how Rockstar Games takes up the free .ymt slots every upda
 * In game version **b2699** (mpsum2), we have **about 16 additional free .ymt slots to be used**
 * In game version **b2802/b2824/b2845** (mpchristmas3), we have **about 14 additional free .ymt slots to be used**
 * In game version **b2944** (mp2023_01), we have **about 12 additional free .ymt slots to be used**
-* In **current** game version **b3095** (mp2023_02), we have **about 10 additional free .ymt slots to be used**
+* In game version **b3095** (mp2023_02), we have **about 10 additional free .ymt slots to be used**
+* In **latest** game version **b3258** (mp2024_01), we have **about 8 additional free .ymt slots to be used**
 
 # creaturemetadata files
 
