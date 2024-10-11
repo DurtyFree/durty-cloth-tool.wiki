@@ -57,8 +57,8 @@ The Element Club Argentum allows server owners to stream custom clothing within 
 
 *See detailed installation and permission steps [here](https://docs.vespura.com/vmenu/installation/#installation-steps).
 
-- Move the Durty Cloth Tool generated add-on generated resources to your server/resources folder
-- Add `start yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your [server.cfg](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#servercfg)
+- Move the Durty Cloth Tool generated add-on resource to your server / resources folder
+- Add `ensure yourclothtoolresourcename` (Should be named like your cloth collection, visible in the build window) to your [server.cfg](https://docs.fivem.net/docs/server-manual/setting-up-a-server-vanilla/#servercfg)
 - Start your server and connect to it (localhost)
 - Press `M` on your keyboard to open the menu and browse thru your new added clothes (They are always added to the end / last DLC clothes).
 
@@ -72,6 +72,8 @@ ensure ClothPack3
 ```
 
 In the example above, we would have 4 clothing packs, however in the order of 4, 2, 1, and 3. We can of course rearrange this to our own preference.
+
+*Please note that we can not provide support for other clothing menus.*
 
 ------------------------------
 
