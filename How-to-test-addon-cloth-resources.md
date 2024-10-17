@@ -80,7 +80,17 @@ In the example above, we would have 4 clothing packs, however in the order of 4,
 
 ### Testing on Singleplayer:
 
-- Download and install **OpenIV** (https://openiv.com/)
+ScripthookV is necessary for mods and scripts in Single Player mode. You can download it from this link: 
+
+http://www.dev-c.com/gtav/scripthookv/
+
+- Place the ScriptHookV.dll file in the game's main directory, where GTA5.exe is located.
+
+- To load .asi plugins, you’ll need to have an ASI Loader installed. You can either download it separately or use the latest version included with the package (dinput8.dll).
+
+*If you have an older version of the ASI Loader (dsound.dll) installed, make sure to delete it.*
+
+Download and install **OpenIV** (https://openiv.com/)
 
 - Open **OpenIV ASI Manager** and install **ASI Loader & OpenIV.ASI**
   - This allows for loading additional singleplayer mods without editing the original game
