@@ -1,3 +1,7 @@
+> [!WARNING]  
+> This information is most likely OUTDATED.
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+
 Durty Cloth Tool supports setting GTA V Prop Mask Models that will essentially mask parts of the players vision in first person.
 
 ## How to set a prop mask model
