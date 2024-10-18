@@ -1,3 +1,7 @@
+> [!WARNING]  
+> This information is most likely OUTDATED.
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+
 # Hats that don't glitch your hairs and high heels that work
 
 
