@@ -1,6 +1,6 @@
 > [!WARNING]  
 > This information is most likely OUTDATED.
-> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/getting-started/testing-addon-clothes
 
 # How To Test Add-On Cloth Resources 👕
 
