@@ -1,3 +1,7 @@
+> [!WARNING]  
+> This information is most likely OUTDATED.
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+
 # Resolve meta data by name
 The tool tries to automatically resolve model and texture meta data from the file name. Correct meta data is important to properly add new models. 
 If the tool is not able to resolve some of the needed meta data information, from the filename, it will automatically prompt you with a dialog to set it manually:
