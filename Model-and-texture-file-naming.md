@@ -1,6 +1,6 @@
 > [!WARNING]  
 > This information is most likely OUTDATED.
-> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/game-mechanics/files-naming
 
 # Resolve meta data by name
 The tool tries to automatically resolve model and texture meta data from the file name. Correct meta data is important to properly add new models. 
