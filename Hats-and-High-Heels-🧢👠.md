@@ -1,6 +1,6 @@
 > [!WARNING]  
 > This information is most likely OUTDATED.
-> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/basics/essential-knowledge/cutting-hairs
 
 # Hats that don't glitch your hairs and high heels that work
 
