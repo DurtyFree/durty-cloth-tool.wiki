@@ -1,6 +1,6 @@
 > [!WARNING]  
 > This information is most likely OUTDATED.
-> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/game-mechanics/game-limits-and-crashes
 
 # GTA V Game Engine limits
 Internally the game has a fixed amount of .ymt files that can be loaded in total. This limit seems to be ~~80 (before mpg9ec)~~ **around 100 (since mpg9ec)** .ymt files **per gender** in total.
