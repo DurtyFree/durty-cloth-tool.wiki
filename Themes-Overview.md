@@ -1,6 +1,6 @@
 > [!WARNING]  
 > This information is most likely OUTDATED.
-> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/basics/useful-to-know/themes
 
 Durty Cloth Tool comes with a variety of themes, including various dark themed color variants. 
 
