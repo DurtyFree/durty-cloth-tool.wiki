@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Documentation has been reworked and is now available at https://docs.gta.clothing
+
 Welcome to the Durty Cloth Tool Wiki.
 
 
