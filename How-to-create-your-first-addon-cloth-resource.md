@@ -1,3 +1,7 @@
+> [!WARNING]  
+> This information is most likely OUTDATED.
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing/getting-started/first-cloth-resource
+
 ## Durty Cloth Tool is an extensive tool allowing users to create add-on clothing packs for AltV, FiveM, Single Player and RageMP.
 
 ![Durty Cloth Tool Preview](https://gta.clothing/assets/img/graphics/static/app-1.png)
