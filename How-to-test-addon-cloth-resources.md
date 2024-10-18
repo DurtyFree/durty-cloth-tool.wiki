@@ -1,3 +1,7 @@
+> [!WARNING]  
+> This information is most likely OUTDATED.
+> **Documentation has been reworked and is now available at** https://docs.gta.clothing
+
 # How To Test Add-On Cloth Resources 👕
 
 Testing your add-on cloth resources **should always happen on a clean enviroment** - This means that you should ideally not run any other mods or server resources other than what is ***needed*** to test your new clothes.
